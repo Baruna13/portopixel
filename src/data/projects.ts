@@ -87,20 +87,23 @@ export const PROJECTS: Project[] = [
     features: ["Food donation distribution", "Live volunteer tracking with the Google Maps API", "REST API"],
   },
   {
-    id: "sig-zonasi",
+    id: "eduzone",
     missionNumber: 6,
-    title: "SIG Zonasi Radius Rumah-Sekolah",
+    title: "EduZone",
     role: "Project Manager",
     status: "Completed",
     purpose:
-      "A Web GIS that verifies school zoning (PPDB) based on the distance from a student's home to the school, built for a Geographic Information Systems course in 2026.",
+      "Originally titled “SIG Zonasi Radius Rumah-Sekolah”: a Web GIS that checks school zoning (SPMB/PPDB) based on the distance from a student's home to the school, built for a Geographic Information Systems course in 2026.",
     tech: ["Leaflet.js", "Turf.js"],
     features: [
+      "Domicile zoning check",
+      "Nearest public school recommendations",
       "Led a team of 5 using Agile Scrum",
       "Planned three sprints and monitored progress",
       "Managed communication and prototype demos with the lecturer as project sponsor",
       "Drafted the Project Charter with the team: scope, budget, and roles",
     ],
+    liveUrl: "https://eduzone-bogor.vercel.app",
   },
   {
     id: "digilib",
@@ -120,5 +123,26 @@ export const PROJECTS: Project[] = [
       "Excel and PDF report export",
       "Automated email reminders",
     ],
+  },
+  {
+    id: "aksaralens",
+    missionNumber: 8,
+    title: "AksaraLens — Javanese Script Learning App",
+    role: "Backend Developer",
+    status: "Completed",
+    purpose:
+      "A mobile-first web app for learning Javanese script (aksara Jawa) step by step, with a handwriting checker and a printed-script photo reader that run on the device. Built as a 2026 university course project with a team of three.",
+    tech: ["React", "TypeScript", "Supabase", "PostgreSQL", "Vitest", "Vercel"],
+    features: [
+      "Email and Google sign-in with Supabase Auth",
+      "Guest mode with progress saved locally, no account required",
+      "Guest-to-account progress migration that merges completed lessons and sums letter statistics",
+      "Offline write queue that syncs progress when the connection returns",
+      "Per-user data isolation with PostgreSQL Row Level Security",
+      "Automatic profile creation through a database trigger",
+      "Account deletion that removes all of a user's data",
+      "Static JSON learning content validated by automated tests",
+    ],
+    liveUrl: "https://aksara-lens.vercel.app",
   },
 ];

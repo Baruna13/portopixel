@@ -35,6 +35,7 @@ export const SKILLS: Skill[] = [
   { name: "Postman", category: "OTHER" },
   { name: "Vercel", category: "OTHER" },
   { name: "PHPUnit", category: "OTHER" },
+  { name: "Vitest", category: "OTHER" },
   { name: "Figma", category: "OTHER" },
   { name: "Electron", category: "OTHER" },
   { name: "Google Maps API", category: "OTHER" },
